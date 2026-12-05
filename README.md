@@ -15,4 +15,4 @@ checksum of the file you downloaded before installing it:
 - macOS or Linux: `shasum -a 256 vibhavgpt-android.apk`
 
 Only install files downloaded from these official pages or this repository.
-VibhavGPT is operated by Pansophy LLC. Questions: support@pansophy.com.
+For installation and account help, see the app download pages above.
